@@ -1,0 +1,137 @@
+[
+  {
+    "id": "0ca56f5ed505d9e57ab0e85b",
+    "customer": {
+      "name": "aravind",
+      "email": "aravindhan.t24@gmail.com",
+      "mobile": "9840777137"
+    },
+    "address": {
+      "fullName": "aravind",
+      "mobile": "9840777137",
+      "street": "25 gokulam nagar",
+      "city": "chennai",
+      "pincode": "600091"
+    },
+    "paymentMethod": "Cash on delivery",
+    "items": [
+      {
+        "productId": 2,
+        "name": "Aashirvaad Superior MP Atta",
+        "quantity": 1,
+        "price": 420,
+        "lineTotal": 420
+      },
+      {
+        "productId": 10,
+        "name": "Fresh Bananas Robusta",
+        "quantity": 2,
+        "price": 52,
+        "lineTotal": 104
+      }
+    ],
+    "subtotal": 524,
+    "deliveryFee": 49,
+    "total": 573,
+    "status": "Placed",
+    "source": "web",
+    "createdAt": "2026-04-06T15:00:34.336Z"
+  },
+  {
+    "id": "7d76f76609764d8680ba3e1b",
+    "customer": {
+      "name": "Deepu",
+      "email": "deepu@gmail.com",
+      "mobile": "9840253745"
+    },
+    "address": {
+      "fullName": "Deepu",
+      "mobile": "9840253745",
+      "street": "1023,gokulam nagar",
+      "city": "pudukkottai",
+      "pincode": "622002"
+    },
+    "paymentMethod": "Card",
+    "items": [
+      {
+        "productId": 1,
+        "name": "Fortune Sunlite Refined Sunflower Oil",
+        "quantity": 1,
+        "price": 145,
+        "lineTotal": 145
+      },
+      {
+        "productId": 3,
+        "name": "Tata Salt",
+        "quantity": 1,
+        "price": 25,
+        "lineTotal": 25
+      },
+      {
+        "productId": 8,
+        "name": "Amul Taaza Toned Milk",
+        "quantity": 1,
+        "price": 58,
+        "lineTotal": 58
+      },
+      {
+        "productId": 13,
+        "name": "Lay’s American Style Cream & Onion",
+        "quantity": 1,
+        "price": 20,
+        "lineTotal": 20
+      }
+    ],
+    "subtotal": 248,
+    "deliveryFee": 49,
+    "total": 297,
+    "status": "Placed",
+    "source": "web",
+    "createdAt": "2026-04-07T05:01:05.440Z"
+  },
+  {
+    "id": "b9b3421304ce57499caef2f6",
+    "customer": {
+      "name": "arun",
+      "email": "arun@gmail.com",
+      "mobile": "9854237512"
+    },
+    "address": {
+      "fullName": "arun",
+      "mobile": "9854237512",
+      "street": "56,palaniappa nagar",
+      "city": "chennai",
+      "pincode": "600091"
+    },
+    "paymentMethod": "UPI",
+    "items": [
+      {
+        "productId": 1,
+        "name": "Fortune Sunlite Refined Sunflower Oil",
+        "quantity": 1,
+        "price": 145,
+        "lineTotal": 145
+      },
+      {
+        "productId": 4,
+        "name": "Surf Excel Easy Wash Detergent Powder",
+        "quantity": 1,
+        "price": 238,
+        "lineTotal": 238
+      },
+      {
+        "productId": 6,
+        "name": "Dove Deep Moisture Body Wash",
+        "quantity": 1,
+        "price": 349,
+        "lineTotal": 349
+      }
+    ],
+    "subtotal": 732,
+    "deliveryFee": 0,
+    "total": 732,
+    "status": "Placed",
+    "source": "web",
+    "createdAt": "2026-04-07T05:04:55.591Z"
+  }
+]

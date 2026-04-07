@@ -1,0 +1,328 @@
+[
+  {
+    "id": 1,
+    "sku": "SB-GR-001",
+    "name": "Fortune Sunlite Refined Sunflower Oil",
+    "image": "/products/sunflower-oil.png",
+    "category": "Grocery",
+    "size": "1 L",
+    "price": 145,
+    "originalPrice": 175,
+    "discount": 17,
+    "tone": "gold",
+    "rating": 4.6,
+    "delivery": "Today, 30 min slot",
+    "description": "Light sunflower oil for everyday frying, sauteing and family cooking.",
+    "highlights": [
+      "Heart-friendly cooking oil",
+      "Trusted pantry staple",
+      "Great for daily use"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "In stock",
+      "quantity": 24
+    }
+  },
+  {
+    "id": 2,
+    "sku": "SB-GR-002",
+    "name": "Aashirvaad Superior MP Atta",
+    "image": "/products/atta.png",
+    "category": "Grocery",
+    "size": "10 kg",
+    "price": 420,
+    "originalPrice": 480,
+    "discount": 13,
+    "tone": "sunrise",
+    "rating": 4.8,
+    "delivery": "Today, evening slot",
+    "description": "Soft chapati flour with dependable quality for monthly family shopping.",
+    "highlights": [
+      "Stone-ground wheat",
+      "Family saver pack",
+      "Ideal for everyday rotis"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "In stock",
+      "quantity": 18
+    }
+  },
+  {
+    "id": 3,
+    "sku": "SB-GR-003",
+    "name": "Tata Salt",
+    "image": "/products/salt.png",
+    "category": "Grocery",
+    "size": "1 kg",
+    "price": 25,
+    "originalPrice": 28,
+    "discount": 11,
+    "tone": "meadow",
+    "rating": 4.7,
+    "delivery": "Today, 30 min slot",
+    "description": "Vacuum-evaporated iodised salt for consistent taste and everyday cooking.",
+    "highlights": [
+      "Iodised salt",
+      "Kitchen essential",
+      "Clean fine texture"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "In stock",
+      "quantity": 80
+    },
+    "updatedAt": "2026-04-06T19:30:29.296Z"
+  },
+  {
+    "id": 4,
+    "sku": "SB-HH-001",
+    "name": "Surf Excel Easy Wash Detergent Powder",
+    "image": "/products/detergent.png",
+    "category": "Household",
+    "size": "2 kg",
+    "price": 238,
+    "originalPrice": 289,
+    "discount": 18,
+    "tone": "ocean",
+    "rating": 4.5,
+    "delivery": "Tomorrow morning",
+    "description": "Low-foam detergent powder designed for easy wash performance and bright clothes.",
+    "highlights": [
+      "Strong stain removal",
+      "Works in bucket wash",
+      "Value refill size"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "In stock",
+      "quantity": 16
+    }
+  },
+  {
+    "id": 5,
+    "sku": "SB-HH-002",
+    "name": "Lizol Citrus Disinfectant Floor Cleaner",
+    "image": "/products/floor-cleaner.png",
+    "category": "Household",
+    "size": "1 L",
+    "price": 189,
+    "originalPrice": 225,
+    "discount": 16,
+    "tone": "mint",
+    "rating": 4.4,
+    "delivery": "Today, evening slot",
+    "description": "Fresh citrus cleaner that keeps floors hygienic and smelling clean.",
+    "highlights": [
+      "Citrus fragrance",
+      "Multi-surface use",
+      "Daily cleaning essential"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "In stock",
+      "quantity": 14
+    }
+  },
+  {
+    "id": 6,
+    "sku": "SB-PC-001",
+    "name": "Dove Deep Moisture Body Wash",
+    "image": "/products/body-wash.png",
+    "category": "Personal Care",
+    "size": "800 ml",
+    "price": 349,
+    "originalPrice": 399,
+    "discount": 12,
+    "tone": "blush",
+    "rating": 4.8,
+    "delivery": "Today, 30 min slot",
+    "description": "Moisturizing body wash with a creamy formula for softer skin after every shower.",
+    "highlights": [
+      "Deep moisture care",
+      "Family-size bottle",
+      "Gentle on skin"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "In stock",
+      "quantity": 10
+    }
+  },
+  {
+    "id": 7,
+    "sku": "SB-PC-002",
+    "name": "Colgate Strong Teeth Toothpaste Combo",
+    "image": "/products/toothpaste.png",
+    "category": "Personal Care",
+    "size": "300 g",
+    "price": 136,
+    "originalPrice": 160,
+    "discount": 15,
+    "tone": "berry",
+    "rating": 4.5,
+    "delivery": "Today, evening slot",
+    "description": "Family combo toothpaste pack for stronger teeth and everyday oral care.",
+    "highlights": [
+      "Combo value pack",
+      "Trusted oral care",
+      "Family essential"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "In stock",
+      "quantity": 34
+    }
+  },
+  {
+    "id": 8,
+    "sku": "SB-DB-001",
+    "name": "Amul Taaza Toned Milk",
+    "image": "/products/milk.png",
+    "category": "Dairy & Bakery",
+    "size": "1 L",
+    "price": 58,
+    "originalPrice": 64,
+    "discount": 9,
+    "tone": "cream",
+    "rating": 4.6,
+    "delivery": "Today, 30 min slot",
+    "description": "Fresh toned milk for tea, coffee, breakfast bowls and daily home use.",
+    "highlights": [
+      "Daily fresh pack",
+      "Versatile kitchen staple",
+      "Trusted dairy brand"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "In stock",
+      "quantity": 52
+    }
+  },
+  {
+    "id": 9,
+    "sku": "SB-DB-002",
+    "name": "Harvest Gold 100% Atta Bread",
+    "image": "/products/bread.png",
+    "category": "Dairy & Bakery",
+    "size": "400 g",
+    "price": 48,
+    "originalPrice": 55,
+    "discount": 13,
+    "tone": "toast",
+    "rating": 4.3,
+    "delivery": "Today, 30 min slot",
+    "description": "Soft atta bread loaf for sandwiches, toast and quick breakfast meals.",
+    "highlights": [
+      "Whole wheat goodness",
+      "Breakfast favorite",
+      "Soft fresh slices"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "In stock",
+      "quantity": 21
+    }
+  },
+  {
+    "id": 10,
+    "sku": "SB-FV-001",
+    "name": "Fresh Bananas Robusta",
+    "image": "/products/banana.png",
+    "category": "Fruits & Vegetables",
+    "size": "1 kg",
+    "price": 52,
+    "originalPrice": 64,
+    "discount": 19,
+    "tone": "banana",
+    "rating": 4.7,
+    "delivery": "Picked today",
+    "description": "Naturally sweet bananas selected for freshness, snacks and lunch boxes.",
+    "highlights": [
+      "Farm-fresh produce",
+      "Naturally sweet",
+      "Ideal for kids and smoothies"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "Picked today",
+      "quantity": 33
+    }
+  },
+  {
+    "id": 11,
+    "sku": "SB-FV-002",
+    "name": "Tomato Hybrid",
+    "image": "/products/tomato.png",
+    "category": "Fruits & Vegetables",
+    "size": "1 kg",
+    "price": 34,
+    "originalPrice": 42,
+    "discount": 19,
+    "tone": "tomato",
+    "rating": 4.2,
+    "delivery": "Picked today",
+    "description": "Fresh tomatoes for curries, salads and everyday home cooking.",
+    "highlights": [
+      "Kitchen daily staple",
+      "Fresh market quality",
+      "Value produce pricing"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "Picked today",
+      "quantity": 27
+    }
+  },
+  {
+    "id": 12,
+    "sku": "SB-SB-001",
+    "name": "Coca-Cola Soft Drink",
+    "image": "/products/cola.png",
+    "category": "Snacks & Beverages",
+    "size": "2.25 L",
+    "price": 95,
+    "originalPrice": 110,
+    "discount": 14,
+    "tone": "cola",
+    "rating": 4.4,
+    "delivery": "Today, evening slot",
+    "description": "Party-size soft drink bottle perfect for gatherings, meals and celebrations.",
+    "highlights": [
+      "Party size pack",
+      "Chilled refreshment",
+      "Great with snacks"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "In stock",
+      "quantity": 19
+    }
+  },
+  {
+    "id": 13,
+    "sku": "SB-SB-002",
+    "name": "Lay’s American Style Cream & Onion",
+    "image": "/products/chips.png",
+    "category": "Snacks & Beverages",
+    "size": "82 g",
+    "price": 20,
+    "originalPrice": 25,
+    "discount": 20,
+    "tone": "chips",
+    "rating": 4.5,
+    "delivery": "Today, 30 min slot",
+    "description": "Crunchy chips with a classic cream and onion flavor for quick cravings.",
+    "highlights": [
+      "Popular snack pick",
+      "Classic flavor",
+      "Budget-friendly treat"
+    ],
+    "inventory": {
+      "available": true,
+      "stockStatus": "In stock",
+      "quantity": 45
+    }
+  }
+]

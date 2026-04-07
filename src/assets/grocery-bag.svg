@@ -1,0 +1,14 @@
+<svg width="320" height="240" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" rx="32" fill="#F7F1D7"/>
+  <ellipse cx="157" cy="199" rx="82" ry="17" fill="#D9E7D8"/>
+  <path d="M101 90C101 78.9543 109.954 70 121 70H204C215.046 70 224 78.9543 224 90V186C224 197.046 215.046 206 204 206H121C109.954 206 101 197.046 101 186V90Z" fill="#0C7C45"/>
+  <path d="M129 95C129 74.5655 145.565 58 166 58V58C186.435 58 203 74.5655 203 95V102H188V95C188 82.8497 178.15 73 166 73V73C153.85 73 144 82.8497 144 95V102H129V95Z" fill="#147D4C"/>
+  <rect x="116" y="105" width="94" height="82" rx="14" fill="#FCEEA2"/>
+  <circle cx="145" cy="126" r="12" fill="#F6A623"/>
+  <rect x="160" y="116" width="27" height="24" rx="7" fill="#FFFFFF"/>
+  <rect x="133" y="146" width="56" height="14" rx="7" fill="#FFD10A"/>
+  <rect x="154" y="134" width="18" height="32" rx="9" fill="#FF6B35"/>
+  <path d="M144 126C144 117.716 150.716 111 159 111H160V141H159C150.716 141 144 134.284 144 126Z" fill="#4CAF50"/>
+  <circle cx="190" cy="129" r="11" fill="#FF6B6B"/>
+  <path d="M191 111C197.075 111 202 115.925 202 122V129H180V122C180 115.925 184.925 111 191 111V111Z" fill="#2F855A"/>
+</svg>
